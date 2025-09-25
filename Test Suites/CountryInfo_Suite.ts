@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>CountryInfo_Suite</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>5121a03c-f0fd-46d4-b1d3-3db67e8e839b</testSuiteGuid>
+   <testCaseLink>
+      <guid>7d3699ae-5ca0-4ec7-95b3-3c78d08ffabe</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/API Datadriven Testing</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>abdb3835-eb3b-4fa7-977b-d14c9aed72b2</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/CountryInfo_TestData</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>abdb3835-eb3b-4fa7-977b-d14c9aed72b2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>CountryCode</value>
+         <variableId>c361d474-0eff-4993-be82-1c86f9364153</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>abdb3835-eb3b-4fa7-977b-d14c9aed72b2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Currency1</value>
+         <variableId>1ee31c2e-3155-4335-98a4-a13018f033db</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>abdb3835-eb3b-4fa7-977b-d14c9aed72b2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Capital</value>
+         <variableId>c06e67ff-fafd-4a82-9274-f22856793ef2</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
